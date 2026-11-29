@@ -1,19 +1,19 @@
-# Remote jobs outside the US, November 28, 2026
+# Remote jobs outside the US, November 29, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 345 today including 26 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 329 today including 11 new. 
 
-## Free shortlist (2026-11-28)
+## Free shortlist (2026-11-29)
 
-- **Senior Consultant ERP | Warenwirtschaft, Logistik | bis 60% Home Office, bis 99.000 € (mwd)** @ Vesterling AG [pay shown] (Germany, posted 2026-11-27) - https://de.linkedin.com/jobs/view/senior-consultant-erp-warenwirtschaft-logistik-bis-60%25-home-office-bis-99-000-%e2%82%ac-mwd-at-vesterling-ag-4314605589
-- **Expert Talent Pool Associate, AI Feedback and Alignment** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/b2967c3a-9c4d-4567-8f98-d9e60565db3b
-- **Director, Professional Services** @ Abnormal (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981241417
-- **Global Mobility & Immigration Specialist** @ Remote People (EMEA, posted 2026-11-27) - https://job-boards.eu.greenhouse.io/remotepeople/jobs/5054226101
-- **Senior Software Engineer, Backend (Trust Infra)** @ Affirm (Canada, posted 2026-11-27) - https://job-boards.greenhouse.io/affirm/jobs/8199163003
-- **Email Deliverability Consultant** @ Braze (Europe, posted 2026-11-27) - https://job-boards.greenhouse.io/braze/jobs/8416579
-- **Solution Engineering Manager (Expansion)** @ snowflake (Germany, posted 2026-11-27) - https://jobs.ashbyhq.com/snowflake/cdab7f79-0a7b-4183-bffc-a0ac0ad59c90
-- **Data Operations Associate, Expert Talent Pool** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/899eafad-72c7-4423-8bad-dfc077df3774
-- **Data Scientist, Enterprise Analytics** @ GitLab (United Kingdom, posted 2026-11-27) - https://job-boards.greenhouse.io/gitlab/jobs/8963786002
-- **Technical Account Manager (Remote Europe)** @ n8n (Germany, posted 2026-11-27) - https://de.linkedin.com/jobs/view/technical-account-manager-remote-europe-at-n8n-4493896439
+- **German Speaking Senior Consultant – Financial &amp; Legal Consolidation (Remote)** @ Ignite (Germany, posted 2026-11-29) - https://de.linkedin.com/jobs/view/german-speaking-senior-consultant-%e2%80%93-financial-legal-consolidation-remote-at-ignite-4495606551
+- **Release Strategist, Professional Services** @ LaunchDarkly (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871395
+- **Senior Research Software Engineer, Model Evaluations** @ clera (Remote, worldwide, posted 2026-11-28) - https://jobs.ashbyhq.com/clera/f0be290a-311c-4cdd-9f04-4a6fca73d6a6
+- **Senior Consultant SAP EWM | WM, EWM, Logistik, Projekte | 80% Home Office (mwd)** @ Vesterling AG (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/senior-consultant-sap-ewm-wm-ewm-logistik-projekte-80%25-home-office-mwd-at-vesterling-ag-4271498192
+- **Data Analyst** @ FDM Group (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981640632
+- **Data Manager (m/w/d) im PMO - Erfahrung Power-BI / advanced Excel / Spend-Analytics - Homeoffice** @ Randstad Deutschland (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/data-manager-m-w-d-im-pmo-erfahrung-power-bi-advanced-excel-spend-analytics-homeoffice-at-randstad-deutschland-4496040166
+- **Senior Data Analyst** @ InStride (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871423
+- **Senior Support Specialist (d/m/w) Lohn &amp; Gehalt (2nd Level) - Remote** @ Instaffo (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/senior-support-specialist-d-m-w-lohn-gehalt-2nd-level-remote-at-instaffo-4469712581
+- **Technical Resource Center Analyst** @ Hitachi Energy Ltd. (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871542
+- **Junior Cloud Expert | Microsoft 365, Azure, MS Server | bis 60% Home Office (mwd)** @ Vesterling AG (Germany, posted 2026-11-26) - https://de.linkedin.com/jobs/view/junior-cloud-expert-microsoft-365-azure-ms-server-bis-60%25-home-office-mwd-at-vesterling-ag-4487728855
 
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; subscribe: https://remotenotamerica.substack.com
