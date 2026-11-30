@@ -1,19 +1,19 @@
-# Remote jobs outside the US, November 29, 2026
+# Remote jobs outside the US, November 30, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 329 today including 11 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 348 today including 67 new. 
 
-## Free shortlist (2026-11-29)
+## Free shortlist (2026-11-30)
 
-- **German Speaking Senior Consultant – Financial &amp; Legal Consolidation (Remote)** @ Ignite (Germany, posted 2026-11-29) - https://de.linkedin.com/jobs/view/german-speaking-senior-consultant-%e2%80%93-financial-legal-consolidation-remote-at-ignite-4495606551
-- **Release Strategist, Professional Services** @ LaunchDarkly (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871395
-- **Senior Research Software Engineer, Model Evaluations** @ clera (Remote, worldwide, posted 2026-11-28) - https://jobs.ashbyhq.com/clera/f0be290a-311c-4cdd-9f04-4a6fca73d6a6
-- **Senior Consultant SAP EWM | WM, EWM, Logistik, Projekte | 80% Home Office (mwd)** @ Vesterling AG (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/senior-consultant-sap-ewm-wm-ewm-logistik-projekte-80%25-home-office-mwd-at-vesterling-ag-4271498192
-- **Data Analyst** @ FDM Group (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981640632
-- **Data Manager (m/w/d) im PMO - Erfahrung Power-BI / advanced Excel / Spend-Analytics - Homeoffice** @ Randstad Deutschland (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/data-manager-m-w-d-im-pmo-erfahrung-power-bi-advanced-excel-spend-analytics-homeoffice-at-randstad-deutschland-4496040166
-- **Senior Data Analyst** @ InStride (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871423
-- **Senior Support Specialist (d/m/w) Lohn &amp; Gehalt (2nd Level) - Remote** @ Instaffo (Germany, posted 2026-11-28) - https://de.linkedin.com/jobs/view/senior-support-specialist-d-m-w-lohn-gehalt-2nd-level-remote-at-instaffo-4469712581
-- **Technical Resource Center Analyst** @ Hitachi Energy Ltd. (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981871542
-- **Junior Cloud Expert | Microsoft 365, Azure, MS Server | bis 60% Home Office (mwd)** @ Vesterling AG (Germany, posted 2026-11-26) - https://de.linkedin.com/jobs/view/junior-cloud-expert-microsoft-365-azure-ms-server-bis-60%25-home-office-mwd-at-vesterling-ag-4487728855
+- **Credit Analyst** @ Monzo (United Kingdom, posted 2026-11-30) - https://job-boards.greenhouse.io/monzo/jobs/8098919
+- **Low-touch Customer Success Manager (Remote - EMEA)** @ n8n (Germany, posted 2026-11-30) - https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed
+- **Backend Engineer (Ruby), Plan: Spec-Driven Development** @ GitLab (Europe, posted 2026-11-30) - https://job-boards.greenhouse.io/gitlab/jobs/8749950002
+- **Digital Health Implementation Project Manager** @ USA Solventum US LLC (United Kingdom, posted 2026-11-30) - https://www.adzuna.co.uk/jobs/details/5982943361
+- **(Senior) Berater / Solution Architekt SAP CRM (m/w/d) - 100% remote möglich** @ Thomas Biber Deutschland GmbH (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/senior-berater-solution-architekt-sap-crm-m-w-d-100%25-remote-m%c3%b6glich-at-thomas-biber-deutschland-gmbh-4495688095
+- **Senior CloudOps Engineer (Network Engineer)** @ Wrike (Europe, posted 2026-11-30) - https://job-boards.greenhouse.io/wrike/jobs/4748784005
+- **Production Support Engineer (8 am - 5 pm ET)** @ Pindrop (United Kingdom, posted 2026-11-30) - https://www.adzuna.co.uk/jobs/details/5982943336
+- **Data-Analyst (m/w/d) in SaaS-Startup (Remote / Hybrid)** @ cinify (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/data-analyst-m-w-d-in-saas-startup-remote-hybrid-at-cinify-4494295746
+- **Senior Beaker CP Application Analyst** @ VUMC (United Kingdom, posted 2026-11-29) - https://www.adzuna.co.uk/jobs/details/5982701038
+- **SAP Business Data Cloud Manager (m|w|x) Remote** @ Computer Futures (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/sap-business-data-cloud-manager-m-w-x-remote-at-computer-futures-4374773707
 
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; subscribe: https://remotenotamerica.substack.com
