@@ -1,19 +1,19 @@
-# Remote jobs outside the US, November 30, 2026
+# Remote jobs outside the US, December 01, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 348 today including 67 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 402 today including 133 new. 
 
-## Free shortlist (2026-11-30)
+## Free shortlist (2026-12-01)
 
-- **Credit Analyst** @ Monzo (United Kingdom, posted 2026-11-30) - https://job-boards.greenhouse.io/monzo/jobs/8098919
-- **Low-touch Customer Success Manager (Remote - EMEA)** @ n8n (Germany, posted 2026-11-30) - https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed
-- **Backend Engineer (Ruby), Plan: Spec-Driven Development** @ GitLab (Europe, posted 2026-11-30) - https://job-boards.greenhouse.io/gitlab/jobs/8749950002
-- **Digital Health Implementation Project Manager** @ USA Solventum US LLC (United Kingdom, posted 2026-11-30) - https://www.adzuna.co.uk/jobs/details/5982943361
-- **(Senior) Berater / Solution Architekt SAP CRM (m/w/d) - 100% remote möglich** @ Thomas Biber Deutschland GmbH (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/senior-berater-solution-architekt-sap-crm-m-w-d-100%25-remote-m%c3%b6glich-at-thomas-biber-deutschland-gmbh-4495688095
-- **Senior CloudOps Engineer (Network Engineer)** @ Wrike (Europe, posted 2026-11-30) - https://job-boards.greenhouse.io/wrike/jobs/4748784005
-- **Production Support Engineer (8 am - 5 pm ET)** @ Pindrop (United Kingdom, posted 2026-11-30) - https://www.adzuna.co.uk/jobs/details/5982943336
-- **Data-Analyst (m/w/d) in SaaS-Startup (Remote / Hybrid)** @ cinify (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/data-analyst-m-w-d-in-saas-startup-remote-hybrid-at-cinify-4494295746
-- **Senior Beaker CP Application Analyst** @ VUMC (United Kingdom, posted 2026-11-29) - https://www.adzuna.co.uk/jobs/details/5982701038
-- **SAP Business Data Cloud Manager (m|w|x) Remote** @ Computer Futures (Germany, posted 2026-11-30) - https://de.linkedin.com/jobs/view/sap-business-data-cloud-manager-m-w-x-remote-at-computer-futures-4374773707
+- **Fraud Specialist, Supplier Operations & Governance** @ Twilio (Canada, posted 2026-12-01) - https://job-boards.greenhouse.io/twilio/jobs/8292798
+- **Head of Field & Partner Marketing (Remote Europe / East Coast)** @ n8n (Germany, posted 2026-12-01) - https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf
+- **Backend Engineer (Go), Primitives: Workflow Engine** @ GitLab (United Kingdom, posted 2026-12-01) - https://job-boards.greenhouse.io/gitlab/jobs/8962191002
+- **Senior Software Engineer, Installer/Updater** @ Mozilla (Europe, posted 2026-11-30) - https://job-boards.greenhouse.io/mozilla/jobs/8367114
+- **Director, Supplier Relations APAC** @ Twilio (APAC, posted 2026-12-01) - https://job-boards.greenhouse.io/twilio/jobs/8195222
+- **Director, LATAM Carrier Relations** @ Twilio (LATAM, posted 2026-12-01) - https://job-boards.greenhouse.io/twilio/jobs/8175075
+- **Staff Security GRC Engineer** @ Mozilla (Remote, worldwide, posted 2026-11-30) - https://job-boards.greenhouse.io/mozilla/jobs/8400486
+- **Intermediate Backend Engineer, Abuse Engineering** @ GitLab (Canada, posted 2026-11-30) - https://job-boards.greenhouse.io/gitlab/jobs/8950620002
+- **(Junior) Growth Associate** @ ostrom (Germany, posted 2026-12-01) - https://jobs.ashbyhq.com/ostrom/c2073b43-69b3-41d2-b914-d8fbf17dc8eb
+- **Senior Data Scientist** @ Monzo (United Kingdom, posted 2026-12-01) - https://job-boards.greenhouse.io/monzo/jobs/6180814
 
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; subscribe: https://remotenotamerica.substack.com
