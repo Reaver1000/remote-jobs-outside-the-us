@@ -1,19 +1,19 @@
-# Remote jobs outside the US, December 03, 2026
+# Remote jobs outside the US, December 04, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 380 today including 90 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 395 today including 50 new. 
 
-## Free shortlist (2026-12-03)
+## Free shortlist (2026-12-04)
 
-- **Sales Manager - 100% Remote (d/m/w)** @ AUTO1 Group (Germany, posted 2026-12-03) - https://job-boards.eu.greenhouse.io/auto1group/jobs/5051157101
-- **Business Systems Security Analyst** @ Wrike (Remote, worldwide, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4738294005
-- **Social & Motion Brand Designer** @ OKX (United Kingdom, posted 2026-12-03) - https://job-boards.greenhouse.io/okx/jobs/8223101003
-- **Customer Success Business Operations Manager** @ Dropbox (Canada, posted 2026-12-02) - https://jobs.dropbox.com/listing/8411604
-- **Account Manager L4 - DACH** @ Wrike (Europe, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4692015005
-- **Senior Staff Software Engineer, Payments** @ Airbnb (APAC, posted 2026-12-03) - https://careers.airbnb.com/positions/7525479
-- **Senior Mobile Software Engineer, Quality Engineering** @ Airbnb (LATAM, posted 2026-12-03) - https://careers.airbnb.com/positions/7453190
-- **EMEA Partner & Alliances Lead** @ LaunchDarkly (EMEA, posted 2026-12-01) - https://job-boards.greenhouse.io/launchdarkly/jobs/8221527003
-- **Senior Technischer Spezialist QGrid Remote Service – Automation &amp; Network Technology (m/w/d)** @ Rolls-Royce (Germany, posted 2026-12-03) - https://de.linkedin.com/jobs/view/senior-technischer-spezialist-qgrid-remote-service-%e2%80%93-automation-network-technology-m-w-d-at-rolls-royce-4497121235
-- **Senior Professional Services Consultant- German** @ Wrike (Remote, worldwide, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4630650005
+- **Junior E-Commerce Manager (m/w/d) · Remote** @ Evolve Digital GmbH (Germany, posted 2026-12-04) - https://de.linkedin.com/jobs/view/junior-e-commerce-manager-m-w-d-%c2%b7-remote-at-evolve-digital-gmbh-4498526097
+- **Strategic Client Architect** @ Wrike (Remote, worldwide, posted 2026-12-04) - https://job-boards.greenhouse.io/wrike/jobs/4760767005
+- **Senior Social Media Manager/Global Social Media Lead** @ OKX (United Kingdom, posted 2026-12-04) - https://job-boards.greenhouse.io/okx/jobs/8223069003
+- **Intermediate Backend Engineer, Pipeline Authoring** @ GitLab (Europe, posted 2026-12-04) - https://job-boards.greenhouse.io/gitlab/jobs/8773028002
+- **Senior/Staff Applied Research Software Engineer** @ Twilio (APAC, posted 2026-12-04) - https://job-boards.greenhouse.io/twilio/jobs/8007449
+- **Senior Software Engineer, Backend (Batch Infra)** @ Affirm (Canada, posted 2026-12-03) - https://job-boards.greenhouse.io/affirm/jobs/7785814003
+- **Lead Strategic Engagement Manager, Mexico** @ Duolingo (LATAM, posted 2026-12-03) - https://careers.duolingo.com/jobs/8969846002
+- **Kundenberater Kreditkartenservice Home Office (m/w/d)** @ Orizon (Germany, posted 2026-12-04) - https://de.linkedin.com/jobs/view/kundenberater-kreditkartenservice-home-office-m-w-d-at-orizon-4496113026
+- **Senior Account Executive - Travel** @ nium (Remote, worldwide, posted 2026-12-03) - https://jobs.lever.co/nium/4660d5a6-4192-4098-ac39-22cf5b4542a1
+- **Director, Project Delivery** @ snowflake (United Kingdom, posted 2026-12-04) - https://jobs.ashbyhq.com/snowflake/12f33c45-6316-4374-86cc-313c3ffb9d5c
 
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; subscribe: https://remotenotamerica.substack.com
