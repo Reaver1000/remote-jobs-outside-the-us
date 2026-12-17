@@ -1,19 +1,19 @@
-# Remote jobs outside the US, December 16, 2026
+# Remote jobs outside the US, December 17, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 607 today including 101 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 610 today including 89 new. 
 
-## Free shortlist (2026-12-16)
+## Free shortlist (2026-12-17)
 
-- **Supplier Ops Performance Manager, Vulnerable Customers** @ Monzo (United Kingdom, posted 2026-12-16) - https://job-boards.greenhouse.io/monzo/jobs/8488070
-- **Counsel, Senior Compliance Specialist** @ GitLab (Remote, worldwide, posted 2026-12-15) - https://job-boards.greenhouse.io/gitlab/jobs/8981301002
-- **Prime Operations Assistant** @ Coinbase (LATAM, posted 2026-12-16) - https://www.coinbase.com/careers/positions/8250934
-- **CRA II - The Netherlands** @ syneoshealth (Europe, posted 2026-12-16) - https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/nld-remote/cra-ii---the-netherlands_25115690
-- **Customer Success Manager EMEA** @ Remote People (EMEA, posted 2026-12-15) - https://job-boards.eu.greenhouse.io/remotepeople/jobs/5079875101
-- **Staff Forward Deployed Engineer** @ GitLab (Remote, worldwide, posted 2026-12-15) - https://job-boards.greenhouse.io/gitlab/jobs/8976711002
-- **Enterprise Sales Executive** @ Datadog (LATAM, posted 2026-12-15) - https://careers.datadoghq.com/detail/7405834
-- **Platform Professional Services Senior Consultant - NGSIEM (Remote, IND)** @ crowdstrike (APAC, posted 2026-12-16) - https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/india---remote-ap/senior-consultant--platform-professional-services_r30827
-- **Clinical Research Associate (junior possible) - Germany** @ syneoshealth (Germany, posted 2026-12-16) - https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/deu-remote/clinical-research-associate--junior-possible----germany_25115697
-- **VP, Engineering** @ Mozilla (Canada, posted 2026-12-15) - https://job-boards.greenhouse.io/mozilla/jobs/8487421
+- **Account Executive** @ darktrace (Europe, posted 2026-12-17) - https://darktrace.wd3.myworkdayjobs.com/en-us/darktaceexternal/job/sweden-remote/account-executive_jr102751
+- **Compliance Advisory Manager - Payments and Digital Assets** @ Monzo (United Kingdom, posted 2026-12-17) - https://job-boards.greenhouse.io/monzo/jobs/8494473
+- **Remote Automation Support Specialist (SPS) (m/w/d)** @ Körber (Germany, posted 2026-12-17) - https://de.linkedin.com/jobs/view/remote-automation-support-specialist-sps-m-w-d-at-k%c3%b6rber-4503414029
+- **Field Marketing Manager, Firefox Enterprise** @ Mozilla (Remote, worldwide, posted 2026-12-16) - https://job-boards.greenhouse.io/mozilla/jobs/8360088
+- **Strategic Account Executive (Thailand Market)** @ Datadog (APAC, posted 2026-12-17) - https://careers.datadoghq.com/detail/8415483
+- **Professional Services Sr. Platform Analyst (Remote, MEX)** @ crowdstrike (LATAM, posted 2026-12-17) - https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/mexico---remote/professional-services-sr-platform-analyst--remote--mex-_r31358
+- **Compliance Analyst / Senior Compliance Analyst (Special Investigations)** @ OKX (EMEA, posted 2026-12-16) - https://job-boards.greenhouse.io/okx/jobs/8012599003
+- **Senior Operations Manager, Complaints** @ Monzo (United Kingdom, posted 2026-12-17) - https://job-boards.greenhouse.io/monzo/jobs/8493840
+- **Enterprise Account Executive (DACH & European Markets)** @ Staffbase (Germany, posted 2026-12-16) - https://job-boards.greenhouse.io/staffbase/jobs/8988938002
+- **VIP Relationship Manager - Korean Speaking** @ Bybit (APAC, posted 2026-12-17) - https://job-boards.eu.greenhouse.io/bybit/jobs/5057152101
 
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; subscribe: https://remotenotamerica.substack.com
